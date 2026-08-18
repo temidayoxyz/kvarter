@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#EDE8E0"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#3E3A35"/>
+
+  <rect x="120" y="200" width="180" height="240" fill="#3E3A35"/>
+  <rect x="340" y="120" width="180" height="320" fill="#B4522E"/>
+  <rect x="560" y="240" width="180" height="200" fill="#8A8378"/>
+  <rect x="780" y="160" width="180" height="280" fill="#3E3A35"/>
+
+  <rect x="140" y="250" width="80" height="50" fill="#EDE8E0"/>
+  <rect x="360" y="180" width="80" height="50" fill="#EDE8E0"/>
+  <rect x="600" y="290" width="80" height="50" fill="#EDE8E0"/>
+  <rect x="800" y="220" width="80" height="50" fill="#EDE8E0"/>
+
+  <text x="620" y="120" text-anchor="middle" font-family="'Helvetica Neue', Arial, sans-serif" font-size="40" fill="#3E3A35">KVARTER</text>
+  <text x="620" y="590" text-anchor="middle" font-family="'Courier New', monospace" font-size="14" fill="#7D7260" letter-spacing="3">PROPERTY DEVELOPMENT — STOCKHOLM · SINCE 2003 · 14 BUILDINGS</text>
+</svg>
