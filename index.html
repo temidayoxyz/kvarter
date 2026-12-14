@@ -16,22 +16,45 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet" />
 </head>
-<body>
+<body class="page-home">
   <header class="site-header" id="siteHeader"></header>
 
   <main>
     <!-- 01 Hero -->
-    <section class="hero">
-      <div class="hero-media">
+    <section class="hero hero--elevation">
+      <div class="hero-copy container">
+        <h1>Buildings for the <em>city</em></h1>
+        <div class="elevation-sub">
+          <p class="lede">Property development, Stockholm, Est. 2003. Kvarter develops residential buildings in the growing districts of Stockholm — brick, wood, and balconies that face the street. Fourteen projects, all still standing.</p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="./projects.html">Our projects</a>
+            <a class="btn btn-ghost" href="#approach">How we build</a>
+          </div>
+        </div>
+      </div>
+      <div class="elevation-band">
         <img src="/img/hero-city.jpg" alt="Aerial view capturing the historic architectural splendor of a city" width="1400" height="787" />
       </div>
-      <div class="hero-copy container">
-        
-        <h1>Buildings for the <em>city</em></h1>
-        <p class="lede">Property development, Stockholm, Est. 2003. Kvarter develops residential buildings in the growing districts of Stockholm — brick, wood, and balconies that face the street. Fourteen projects, all still standing.</p>
-        <div class="hero-actions">
-          <a class="btn btn-solid" href="./projects.html">Our projects</a>
-          <a class="btn btn-ghost" href="#approach">How we build</a>
+      <div class="container elevation-ledger-wrap">
+        <div class="elevation-ledger" aria-label="Current and recent projects">
+          <a class="elevation-ledger-row" href="./projects.html">
+            <span class="elevation-code">K-11</span>
+            <span class="elevation-name">Trähuset</span>
+            <span class="elevation-detail">Residential, 48 apartments</span>
+            <span class="elevation-status">Complete 2025</span>
+          </a>
+          <a class="elevation-ledger-row" href="./projects.html">
+            <span class="elevation-code">K-12</span>
+            <span class="elevation-name">Murhuset</span>
+            <span class="elevation-detail">Residential, 64 apartments</span>
+            <span class="elevation-status">Complete 2026</span>
+          </a>
+          <a class="elevation-ledger-row" href="./projects.html">
+            <span class="elevation-code">K-13</span>
+            <span class="elevation-name">Balkongerna</span>
+            <span class="elevation-detail">Residential, 36 apartments</span>
+            <span class="elevation-status">Under construction</span>
+          </a>
         </div>
       </div>
     </section>

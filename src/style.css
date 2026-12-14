@@ -979,3 +979,81 @@ ul { list-style: none; }
 .contact-form textarea { min-height: 130px; resize: vertical; }
 
 .form-note { font-size: 0.78rem; color: var(--ink-mute); }
+
+/* Homepage hero — elevation: headline on concrete, photo band, overlapping project ledger (026) */
+body.page-home .hero--elevation {
+  min-height: 0;
+  display: block;
+  align-items: initial;
+  background: var(--concrete);
+  padding-top: clamp(6.75rem, 10vw, 8.75rem);
+  overflow: visible;
+}
+body.page-home .hero--elevation::after { display: none; }
+body.page-home .hero--elevation .hero-copy { padding-bottom: clamp(1.75rem, 3.5vw, 2.75rem); }
+body.page-home .hero--elevation .hero-copy h1 {
+  color: var(--ink);
+  max-width: 16ch;
+  font-size: clamp(2.9rem, 6.5vw, 5.4rem);
+}
+body.page-home .hero--elevation .hero-copy h1 em { color: var(--rust-deep); }
+body.page-home .hero--elevation .elevation-sub {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 2rem 3rem;
+  flex-wrap: wrap;
+  margin-top: 1.75rem;
+}
+body.page-home .hero--elevation .hero-copy .lede { color: var(--ink-soft); max-width: 56ch; margin-top: 0; }
+body.page-home .hero--elevation .hero-actions { margin-top: 0; flex: 0 0 auto; }
+body.page-home .hero--elevation .btn { min-height: 44px; }
+body.page-home .hero--elevation .btn-ghost { border-color: var(--ink-soft); color: var(--ink); }
+body.page-home .hero--elevation .btn-ghost:hover { border-color: var(--ink); background: var(--ink); color: var(--concrete); }
+body.page-home .hero--elevation .elevation-band img {
+  width: 100%;
+  height: clamp(270px, 42vh, 430px);
+  object-fit: cover;
+  filter: none;
+}
+body.page-home .hero--elevation .elevation-ledger-wrap { padding-bottom: clamp(3.5rem, 7vw, 5.5rem); }
+body.page-home .hero--elevation .elevation-ledger {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  margin-top: calc(-1 * clamp(2.25rem, 4.5vw, 3.75rem));
+  position: relative;
+  z-index: 2;
+}
+body.page-home .hero--elevation .elevation-ledger-row {
+  display: grid;
+  grid-template-columns: 4rem minmax(9rem, 1.1fr) 1.4fr auto;
+  gap: 0.5rem 1.25rem;
+  align-items: baseline;
+  padding: 1.05rem 1.35rem;
+  min-height: 44px;
+}
+body.page-home .hero--elevation .elevation-ledger-row + .elevation-ledger-row { border-top: 1px solid var(--rule); }
+body.page-home .hero--elevation .elevation-ledger-row:hover { background: var(--concrete-deep); }
+body.page-home .hero--elevation .elevation-code {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--rust-deep);
+  font-variant-numeric: tabular-nums;
+}
+body.page-home .hero--elevation .elevation-name {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.08rem;
+  color: var(--ink);
+}
+body.page-home .hero--elevation .elevation-detail { font-size: 0.92rem; color: var(--ink-soft); }
+body.page-home .hero--elevation .elevation-status { font-size: 0.92rem; font-weight: 600; color: var(--ink-soft); white-space: nowrap; }
+@media (max-width: 700px) {
+  body.page-home .hero--elevation .elevation-sub { display: block; }
+  body.page-home .hero--elevation .hero-actions { margin-top: 1.75rem; }
+  body.page-home .hero--elevation .elevation-band img { height: 250px; }
+  body.page-home .hero--elevation .elevation-ledger-row { grid-template-columns: 3.25rem 1fr auto; }
+  body.page-home .hero--elevation .elevation-detail { grid-column: 2 / -1; }
+  body.page-home .hero--elevation .elevation-status { grid-column: 3; }
+}
